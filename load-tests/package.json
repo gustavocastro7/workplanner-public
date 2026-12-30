@@ -1,0 +1,12 @@
+{
+  "name": "workplanner-load-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "k6 load tests for WorkPlanner performance validation (SC-007, SC-008)",
+  "scripts": {
+    "test:agenda": "k6 run scenarios.js --env SCENARIO=agenda",
+    "test:concurrent": "k6 run scenarios.js --env SCENARIO=concurrent",
+    "test:all": "k6 run scenarios.js"
+  },
+  "note": "k6 must be installed globally: https://grafana.com/docs/k6/latest/set-up/install-k6/"
+}

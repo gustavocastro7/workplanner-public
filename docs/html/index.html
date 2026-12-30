@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="docs-token" content="__DOCS_TOKEN__">
+  <title>WorkPlanner — Documentação</title>
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="dot"></span>WorkPlanner <small>docs</small></div>
+    <nav id="tabs" class="tabs" role="tablist">
+      <button role="tab" data-tab="architecture">Arquitetura</button>
+      <button role="tab" data-tab="features">Features e fluxos</button>
+      <button role="tab" data-tab="runbooks">Roteiros</button>
+      <button role="tab" data-tab="observability">Observabilidade</button>
+      <button role="tab" data-tab="links">Links</button>
+    </nav>
+  </header>
+  <main>
+    <section id="tab-architecture" hidden></section>
+    <section id="tab-features" hidden></section>
+    <section id="tab-runbooks" hidden></section>
+    <section id="tab-observability" hidden></section>
+    <section id="tab-links" hidden></section>
+  </main>
+  <script src="data/architecture.js"></script>
+  <script src="data/features.js"></script>
+  <script src="data/runbooks.js"></script>
+  <script src="data/links.js"></script>
+  <script src="status.js" onerror="this.remove()"></script>
+  <script src="assets/checklist.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

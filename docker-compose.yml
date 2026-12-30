@@ -1,0 +1,8 @@
+# WorkPlanner - MailHog only (for email capture in dev)
+services:
+  mailhog:
+    image: mailhog/mailhog:v1.0.1
+    restart: unless-stopped
+    ports:
+      - "4202:8025"  # UI
+      - "4203:1025"  # SMTP
